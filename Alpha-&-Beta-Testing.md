@@ -1,0 +1,5 @@
+CWST's Go BB Design project(s) are FOSS (Free and Open Source Software) projects, driven by the community of users, and you and anyone else who uses these are more than welcome to help us make it better! There are many different ways that you and your friends can help by contributing to the CWST's Go BB Design project(s) and Alpha & Beta Testing is one of them. 
+
+Alpha & Beta Testing is regarded as an essential part of making our products into better software and people helping with Alpha & Beta Testing is in a sense, just as important as developers to ensuring the continued success of the project.
+
+Taking a Alpha & Beta Tester role is to help test our products and investigate possible problems that might arise during this process. By bug reporting and tracking process, ensure that projects developers have as much time available for fixing things, and to ensure that users get prompt replies to their queries, and that things are fixed in a timely manner.
