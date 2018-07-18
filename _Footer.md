@@ -2,4 +2,4 @@ Text on this page is available under [Attribution-ShareAlike 3.0 Unported](https
 
 [Privacy Policy](http://mdanes86.wixsite.com/cherrywood/privacy-policy)
 About Official "Go BB Design" Wiki
-Disclaimers
+[Disclaimer](https://github.com/mutt88/The-Hive/wiki/Disclaimer)
